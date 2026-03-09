@@ -1,0 +1,1 @@
+reg delete "HKCU\Console\POSITION" /f
